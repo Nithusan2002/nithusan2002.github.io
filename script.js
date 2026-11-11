@@ -456,10 +456,10 @@ const projectData = {
             demoUrl: "https://github.com/Nithusan2002/spor-okonomi"
         },
         matlogg: {
-            title: { no: "MatLogg", en: "MatLogg" },
+            title: { no: "Spor Mat (tidligere MatLogg)", en: "Spor Mat (formerly MatLogg)" },
             description: {
-                no: "MatLogg er en norsk iOS-app jeg utvikler for rask matlogging, ernæringsoversikt og måloppfølging. Matlogg, historikk og mål lagres lokalt i SQLite, slik at den daglige loggingen fungerer uten nett og uten innlogging.",
-                en: "MatLogg is a Norwegian iOS app I am developing for quick food logging, nutrition summaries and tracking goals. Food logs, history and goals are stored locally in SQLite, so everyday logging works offline without signing in."
+                no: "Prosjektet het tidligere MatLogg og videreføres som Spor Mat. Spor Mat er en norsk iOS-app jeg utvikler for rask matlogging, ernæringsoversikt og måloppfølging. Matlogg, historikk og mål lagres lokalt i SQLite, slik at den daglige loggingen fungerer uten nett og uten innlogging.",
+                en: "Previously called MatLogg, this project continues as Spor Mat. Spor Mat is a Norwegian iOS app I am developing for quick food logging, nutrition summaries and tracking goals. Food logs, history and goals are stored locally in SQLite, so everyday logging works offline without signing in."
             },
             features: {
                 no: ["Matlogging med dagsoversikt, favoritter og historikk", "Strekkodesøk via Open Food Facts og råvaresøk i Matvaretabellen", "Oppfølging av vekt og ernæringsmål", "Vannlogging og lagrede måltider", "Lokal profil med valgfri Supabase-konto"],

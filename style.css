@@ -1673,7 +1673,7 @@ html:not(.js) .project-primary-link { display: none; }
 #prosjekter .project-hero .app-identity span { font-size: 13px; }
 #prosjekter .project-hero .project-thumb-icon { width: 135px; height: 135px; border-radius: 30px; box-shadow: 0 22px 40px #10244320; }
 #prosjekter .project-hero .project-card-body { padding: 32px; justify-content: center; }
-#prosjekter .project-hero h3 { font-size: 38px; letter-spacing: -1px; }
+#prosjekter .project-hero h3 { font-size: 38px; letter-spacing: -1px; line-height: 1.15; }
 #prosjekter .project-hero .project-card-body > p:first-of-type { flex-grow: 0; font-size: 15px; line-height: 1.7; }
 #prosjekter .project-featured-badge { align-self: flex-start; margin-bottom: 14px; padding: 7px 10px; border-radius: 5px; background: #fce5da; color: #a52b45; font-size: 12px; }
 #prosjekter .project-hero .project-actions { margin-top: 18px; gap: 12px; }
