@@ -30,7 +30,7 @@
     <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="tailwind.min.css?v=20260928">
-    <link rel="stylesheet" href="style.css?v=20261129-warm-frame">
+    <link rel="stylesheet" href="style.css?v=20261129-menu-actions">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -67,15 +67,36 @@
         </div>
         <div id="mobile-menu" class="side-nav-content">
             <div class="side-nav-links">
-                <a href="#hjem" class="nav-link" data-view-link="hjem" data-no="Hjem" data-en="Home">Hjem</a>
-                <a href="#om-meg" class="nav-link" data-view-link="om-meg" data-no="Om meg" data-en="About me">Om meg</a>
-                <a href="#prosjekter" class="nav-link" data-view-link="prosjekter" data-no="Prosjekter" data-en="Projects">Prosjekter</a>
-                <a href="#ferdigheter" class="nav-link" data-view-link="ferdigheter" data-no="Ferdigheter" data-en="Skills">Ferdigheter</a>
-                <a href="#kontakt" class="nav-link" data-view-link="kontakt" data-no="Kontakt" data-en="Contact">Kontakt</a>
+                <a href="#hjem" class="nav-link" data-view-link="hjem">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-6h6v6"/></svg>
+                    <span class="side-nav-label" data-no="Hjem" data-en="Home">Hjem</span>
+                </a>
+                <a href="#om-meg" class="nav-link" data-view-link="om-meg">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4 21v-2a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v2"/></svg>
+                    <span class="side-nav-label" data-no="Om meg" data-en="About me">Om meg</span>
+                </a>
+                <a href="#prosjekter" class="nav-link" data-view-link="prosjekter">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h5l2 2h7a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+                    <span class="side-nav-label" data-no="Prosjekter" data-en="Projects">Prosjekter</span>
+                </a>
+                <a href="#ferdigheter" class="nav-link" data-view-link="ferdigheter">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg>
+                    <span class="side-nav-label" data-no="Ferdigheter" data-en="Skills">Ferdigheter</span>
+                </a>
+                <a href="#kontakt" class="nav-link" data-view-link="kontakt">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    <span class="side-nav-label" data-no="Kontakt" data-en="Contact">Kontakt</span>
+                </a>
             </div>
             <div class="side-nav-footer">
-                <button type="button" id="language-toggle" class="language-pill">English</button>
-                <a href="assets/Nithusan_Krishnasamymudali_CV.pdf" target="_blank" rel="noopener noreferrer" class="side-cv-link" data-no="Åpne CV ↗" data-en="Open CV ↗">Åpne CV ↗</a>
+                <button type="button" id="language-toggle" class="side-nav-action">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18z"/></svg>
+                    <span class="side-nav-label" data-no="English" data-en="Norsk">English</span>
+                </button>
+                <a href="assets/Nithusan_Krishnasamymudali_CV.pdf" target="_blank" rel="noopener noreferrer" class="side-nav-action">
+                    <svg class="side-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8m-8 4h6"/></svg>
+                    <span class="side-nav-label" data-no="Åpne CV" data-en="Open CV">Åpne CV</span>
+                </a>
             </div>
         </div>
     </nav>
@@ -471,6 +492,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=20261111-spor-mat"></script>
+    <script src="script.js?v=20261129-menu-actions"></script>
 </body>
 </html>
