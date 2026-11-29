@@ -1160,6 +1160,7 @@ h5 {
     width: 100%;
     aspect-ratio: 4 / 5;
     object-fit: cover;
+    object-position: 57% center;
 }
 
 .personal-background { padding: 5.5rem 0; }
