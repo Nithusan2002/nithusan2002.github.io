@@ -6,7 +6,7 @@
     <title>Nithusan Krishnasamymudali | Backendutvikler</title>
     <meta name="description" content="Backendutvikler med bachelor i informatikk fra UiO. Se mine prosjekter med Kotlin, Spring Boot og PostgreSQL, og apper for iOS og Android.">
     <meta name="author" content="Nithusan Krishnasamymudali">
-    <meta name="theme-color" content="#0f4aa7">
+    <meta name="theme-color" content="#2c2429">
     <link rel="canonical" href="https://nithusan.no/">
     <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
@@ -30,7 +30,7 @@
     <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="tailwind.min.css?v=20260928">
-    <link rel="stylesheet" href="style.css?v=20261111-spor-mat">
+    <link rel="stylesheet" href="style.css?v=20261129-warm-frame">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -84,7 +84,7 @@
     <h1 class="sr-only" data-no="Nithusan Krishnasamymudali – backendutviklerportfolio" data-en="Nithusan Krishnasamymudali – backend developer portfolio">Nithusan Krishnasamymudali – backendutviklerportfolio</h1>
 
     <!-- Hero Section -->
-    <section id="hjem" class="hero view-panel view-active flex items-center text-white reveal" data-view="hjem">
+    <section id="hjem" class="hero view-panel view-active flex items-center reveal" data-view="hjem">
         <div class="hero-inner max-w-6xl mx-auto px-4 w-full">
             <div class="hero-grid">
                 <div class="hero-copy">
@@ -99,17 +99,15 @@
                     </div>
                 </div>
                 <div class="hero-panel reveal">
-                    <div class="hero-panel-card mb-4">
-                        <p class="text-sm uppercase tracking-wider text-cyan-100 mb-2" data-no="Fremhevet prosjekt" data-en="Featured project">Fremhevet prosjekt</p>
-                        <h2 class="text-2xl font-bold mb-2">Spor økonomi</h2>
-                        <p class="text-blue-50 text-sm leading-relaxed" data-no="En iOS-app jeg lager for å gjøre det enkelt å se hvor mye du har igjen hver måned. Budsjett, faste utgifter, sparing og investeringer samles på ett sted." data-en="An iOS app I am building to make it easy to see how much money you have left each month. Budgets, recurring expenses, savings and investments are brought together in one place.">En iOS-app jeg lager for å gjøre det enkelt å se hvor mye du har igjen hver måned. Budsjett, faste utgifter, sparing og investeringer samles på ett sted.</p>
+                    <div class="mb-4">
+                        <p class="hero-panel-label text-sm uppercase tracking-wider mb-2" data-no="Fremhevet prosjekt" data-en="Featured project">Fremhevet prosjekt</p>
+                        <h2 class="text-2xl font-bold mb-2">Spor Mat</h2>
+                        <p class="text-sm leading-relaxed" data-no="Jeg bygger en iOS-app for å logge måltider, følge med på ernæring og holde oversikt over mål. Jeg lagrer måltider, historikk og mål lokalt i SQLite, slik at appen fungerer uten nett eller innlogging." data-en="I’m building an iOS app for logging meals, tracking nutrition and following goals. I store meals, history and goals locally in SQLite so the app works offline without signing in.">Jeg bygger en iOS-app for å logge måltider, følge med på ernæring og holde oversikt over mål. Jeg lagrer måltider, historikk og mål lokalt i SQLite, slik at appen fungerer uten nett eller innlogging.</p>
                     </div>
                     <div id="hero-tech-list" class="hero-tech-list">
                         <span>Swift</span>
                         <span>SwiftUI</span>
-                        <span>SwiftData</span>
-                        <span>Supabase</span>
-                        <span>iOS</span>
+                        <span>SQLite</span>
                     </div>
                 </div>
             </div>
@@ -389,50 +387,25 @@
                 <p data-no="Jeg har mest erfaring med backend, men har også bygget apper for både iOS og Android." data-en="My main experience is in backend development, but I have also built apps for both iOS and Android.">Jeg har mest erfaring med backend, men har også bygget apper for både iOS og Android.</p>
             </div>
             <div class="skills-grid">
-                <div class="skill-card reveal">
-                    <span class="skill-index">01</span>
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Backend</h3>
-                    <p class="text-gray-600 text-sm">Kotlin, Java, Spring Boot, REST API</p>
-                    <small data-no="Brukt i JobTracker og studieprosjekter" data-en="Used in JobTracker and university projects">Brukt i JobTracker og studieprosjekter</small>
-                </div>
-                <div class="skill-card reveal">
-                    <span class="skill-index">02</span>
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800" data-no="Databaser" data-en="Databases">Databaser</h3>
-                    <p class="text-gray-600 text-sm">PostgreSQL, SQL, Room, SwiftData</p>
-                    <small data-no="Relasjonelle og lokale databaser" data-en="Relational and local databases">Relasjonelle og lokale databaser</small>
-                </div>
-                <div class="skill-card reveal">
-                    <span class="skill-index">03</span>
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800" data-no="Mobil" data-en="Mobile">Mobil</h3>
-                    <p class="text-gray-600 text-sm">SwiftUI, Jetpack Compose, Android</p>
-                    <small data-no="Brukt i Spor økonomi og LiftOff" data-en="Used in Spor økonomi and LiftOff">Brukt i Spor økonomi og LiftOff</small>
-                </div>
-                <div class="skill-card reveal">
-                    <span class="skill-index">04</span>
-                    <h3 class="text-xl font-semibold mb-2 text-gray-800" data-no="Verktøy" data-en="Tools">Verktøy</h3>
-                    <p class="text-gray-600 text-sm">Git, Docker, GitHub, VS Code</p>
-                    <small data-no="En del av den daglige arbeidsflyten min" data-en="Part of my everyday workflow">En del av den daglige arbeidsflyten min</small>
-                </div>
-            </div>
-            <div class="skills-practice reveal">
-                <div class="skills-practice-main">
-                    <p class="view-eyebrow" data-no="Slik bruker jeg det" data-en="How I use it">Slik bruker jeg det</p>
-                    <h3 data-no="Fra idé til fungerende løsning" data-en="From idea to working solution">Fra idé til fungerende løsning</h3>
-                    <p data-no="Jeg liker å jobbe med hele løpet: finne ut hva som faktisk skal løses, modellere data, bygge funksjonaliteten og forbedre den underveis." data-en="I enjoy working through the whole process: understanding the actual problem, modelling the data, building the functionality and improving it along the way.">Jeg liker å jobbe med hele løpet: finne ut hva som faktisk skal løses, modellere data, bygge funksjonaliteten og forbedre den underveis.</p>
-                    <div class="skills-flow" role="group" aria-label="Arbeidsflyt" data-no-aria-label="Arbeidsflyt" data-en-aria-label="Workflow">
-                        <span data-no="Forstå behovet" data-en="Understand the need">Forstå behovet</span>
-                        <i aria-hidden="true">→</i>
-                        <span data-no="Bygge og teste" data-en="Build and test">Bygge og teste</span>
-                        <i aria-hidden="true">→</i>
-                        <span data-no="Forbedre løsningen" data-en="Improve the solution">Forbedre løsningen</span>
+                <article class="skill-card skill-card--backend reveal">
+<p class="view-eyebrow" data-no="Hovedfokus · Backend" data-en="Main focus · Backend">Hovedfokus · Backend</p><h3 class="skill-title" data-no="Bygger REST-API-er med Kotlin og Spring Boot" data-en="Building REST APIs with Kotlin and Spring Boot">Bygger REST-API-er med Kotlin og Spring Boot</h3><p class="skill-description" data-no="Jeg bruker PostgreSQL til å lagre og hente data, og automatiserte tester til å kontrollere at API-et fungerer." data-en="I use PostgreSQL to store and retrieve data, and automated tests to check that the API works.">Jeg bruker PostgreSQL til å lagre og hente data, og automatiserte tester til å kontrollere at API-et fungerer.</p>
+                    <ul class="skill-tags" aria-label="Backend"><li>Kotlin</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>SQL</li></ul>
+                    <div class="skill-example">
+<p class="view-eyebrow" data-no="Brukt i JobTracker" data-en="Used in JobTracker">Brukt i JobTracker</p><p class="skill-description" data-no="Fem REST-endepunkter og 43 automatiserte tester." data-en="Five REST endpoints and 43 automated tests.">Fem REST-endepunkter og 43 automatiserte tester.</p><button type="button" onclick="openProjectModal('jobTracker')" class="project-primary-link" data-no="Utforsk JobTracker →" data-en="Explore JobTracker →">Utforsk JobTracker →</button>
                     </div>
-                </div>
-                <aside class="skills-current">
-                    <p data-no="Jobber med nå" data-en="Currently working on">Jobber med nå</p>
-                    <h3>Spor økonomi</h3>
-                    <span>SwiftUI · SwiftData · Supabase</span>
-                    <a href="#prosjekter" data-view-link="prosjekter" data-no="Se prosjektet →" data-en="View project →">Se prosjektet →</a>
-                </aside>
+                </article>
+                <article class="skill-card reveal">
+<p class="view-eyebrow" data-no="Mobilutvikling" data-en="Mobile development">Mobilutvikling</p><h3 class="skill-title" data-no="Lager apper for iOS og Android" data-en="Building apps for iOS and Android">Lager apper for iOS og Android</h3><p class="skill-description" data-no="Jeg bygger grensesnitt med SwiftUI og Jetpack Compose, og bruker SwiftData og Room til lokal datalagring." data-en="I build interfaces with SwiftUI and Jetpack Compose, and use SwiftData and Room for local data storage.">Jeg bygger grensesnitt med SwiftUI og Jetpack Compose, og bruker SwiftData og Room til lokal datalagring.</p>
+                    <ul class="skill-tags" aria-label="Mobil / Mobile"><li>SwiftUI</li><li>Jetpack Compose</li><li>SwiftData</li><li>Room</li></ul>
+                    <div class="skill-example">
+<p class="view-eyebrow" data-no="Brukt i Spor økonomi og LiftOff" data-en="Used in Spor økonomi and LiftOff">Brukt i Spor økonomi og LiftOff</p><p class="skill-description" data-no="Budsjettapp for iOS og et studieprosjekt med værdata for rakettoppskytninger på Android." data-en="An iOS budgeting app and an Android university project with weather data for rocket launches.">Budsjettapp for iOS og et studieprosjekt med værdata for rakettoppskytninger på Android.</p><div class="skill-project-links">
+<button type="button" onclick="openProjectModal('sporOkonomi')" class="project-primary-link" data-no="Se Spor økonomi →" data-en="View Spor økonomi →">Se Spor økonomi →</button><button type="button" onclick="openProjectModal('webapp')" class="project-primary-link" data-no="Se LiftOff →" data-en="View LiftOff →">Se LiftOff →</button>
+                    </div></div>
+                </article>
+            </div>
+            <div class="skills-tools reveal">
+<h3 class="" data-no="Verktøy i arbeidsflyten min" data-en="Tools in my workflow">Verktøy i arbeidsflyten min</h3>
+                <ul class="skill-tags"><li>Git</li><li>Docker</li><li>GitHub</li><li>VS Code</li></ul>
             </div>
         </div>
     </section>
@@ -487,7 +460,7 @@
     </div>
 
     <!-- Footer -->
-    <footer class="site-footer bg-gray-800 text-white py-8">
+    <footer class="site-footer text-white py-8">
         <div class="max-w-6xl mx-auto px-4 footer-inner">
             <p data-no="© 2026 Nithusan Krishnasamymudali. Alle rettigheter reservert." data-en="© 2026 Nithusan Krishnasamymudali. All rights reserved.">© 2026 Nithusan Krishnasamymudali. Alle rettigheter reservert.</p>
             <div class="footer-links">
