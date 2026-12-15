@@ -197,33 +197,33 @@ let currentLanguage = 'no';
 
 const pageMetadata = {
     no: {
-        title: 'Nithusan Krishnasamymudali | Backendutvikler',
-        description: 'Backendutvikler med bachelor i informatikk fra UiO. Se mine prosjekter med Kotlin, Spring Boot og PostgreSQL, og apper for iOS og Android.',
+        title: 'Nithusan Krishnasamymudali | Systemutvikling',
+        description: 'Nyutdannet informatiker fra UiO med erfaring innen apputvikling, API-integrasjoner og IT-infrastruktur.',
         ogLocale: 'nb_NO',
-        ogTitle: 'Nithusan Krishnasamymudali | Backendutvikler',
+        ogTitle: 'Nithusan Krishnasamymudali | Systemutvikling',
         ogDescription: 'Se prosjektene mine innen backend- og apputvikling.',
-        ogImageAlt: 'Nithusan Krishnasamymudali – backendutvikler'
+        ogImageAlt: 'Nithusan Krishnasamymudali – systemutvikling'
     },
     en: {
-        title: 'Nithusan Krishnasamymudali | Backend Developer',
-        description: 'Backend developer with a computer science degree from the University of Oslo. Explore my Kotlin, Spring Boot and PostgreSQL projects, plus iOS and Android apps.',
+        title: 'Nithusan Krishnasamymudali | Software Development',
+        description: 'Computer science graduate from the University of Oslo with experience in app development, API integration and IT infrastructure.',
         ogLocale: 'en_GB',
-        ogTitle: 'Nithusan Krishnasamymudali | Backend Developer',
+        ogTitle: 'Nithusan Krishnasamymudali | Software Development',
         ogDescription: 'Explore my backend and app development projects.',
-        ogImageAlt: 'Nithusan Krishnasamymudali – backend developer'
+        ogImageAlt: 'Nithusan Krishnasamymudali – software development'
     }
 };
 
 const viewTitles = {
     no: {
-        hjem: 'Nithusan Krishnasamymudali | Backendutvikler',
+        hjem: 'Nithusan Krishnasamymudali | Systemutvikling',
         'om-meg': 'Om meg | Nithusan Krishnasamymudali',
         prosjekter: 'Prosjekter | Nithusan Krishnasamymudali',
         ferdigheter: 'Ferdigheter | Nithusan Krishnasamymudali',
         kontakt: 'Kontakt | Nithusan Krishnasamymudali'
     },
     en: {
-        hjem: 'Nithusan Krishnasamymudali | Backend Developer',
+        hjem: 'Nithusan Krishnasamymudali | Software Development',
         'om-meg': 'About me | Nithusan Krishnasamymudali',
         prosjekter: 'Projects | Nithusan Krishnasamymudali',
         ferdigheter: 'Skills | Nithusan Krishnasamymudali',
@@ -477,8 +477,8 @@ const projectData = {
                 en: "JobTracker"
             },
             description: {
-                no: "Jeg laget JobTracker fordi jeg ville ha ett sted å holde oversikt over jobbsøknadene mine. Samtidig fikk jeg øvd på å bygge en backend med Kotlin, Spring Boot og PostgreSQL.",
-                en: "I built JobTracker because I wanted one place to keep track of my job applications. It also gave me a chance to practise building a backend with Kotlin, Spring Boot and PostgreSQL."
+                no: "JobTracker er et læringsprosjekt utviklet i hovedsak med AI for å holde oversikt over jobbsøknader og utforske Kotlin, Spring Boot og PostgreSQL.",
+                en: "JobTracker is a learning project developed primarily with AI to track job applications and explore Kotlin, Spring Boot and PostgreSQL."
             },
             features: {
                 no: [
@@ -502,8 +502,8 @@ const projectData = {
             },
             technologies: ["Kotlin", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Gradle", "Docker", "HTML", "CSS", "JavaScript"],
             challenges: {
-                no: "Jeg holdt prosjektet bevisst lite nok til at jeg kunne jobbe med hele flyten selv. Frontend sender forespørsler til REST-API-et, som validerer dataene og lagrer dem i PostgreSQL.",
-                en: "I deliberately kept the project small enough to work on the entire flow myself. The frontend sends requests to the REST API, which validates the data and stores it in PostgreSQL."
+                no: "Prosjektet bruker en enkel klient-server-arkitektur. Frontend sender forespørsler til REST-API-et, som validerer dataene og lagrer dem i PostgreSQL. Jeg bruker prosjektet til å lære mer om denne flyten.",
+                en: "The project uses a simple client-server architecture. The frontend sends requests to the REST API, which validates the data and stores it in PostgreSQL. I use the project to learn more about this flow."
             },
             outcome: {
                 no: "Resultatet er en webapp med fem REST-endepunkter for å opprette, hente, endre og slette jobbsøknader. Alle 43 automatiserte testtilfeller og JAR-bygget bestod i GitHub Actions 18. oktober 2026. Demoen kjører på Render med PostgreSQL hos Supabase. Den bruker fiktive data og nullstilles ved oppstart og hvert 30. minutt. Første oppstart etter inaktivitet kan ta et par minutter. Koden ligger på GitHub.",
