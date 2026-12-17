@@ -293,6 +293,21 @@ h5 {
 
 .hero-panel-label { color: var(--portfolio-accent); }
 
+.js .hero-panel { cursor: pointer; }
+.hero-panel .project-primary-link {
+    min-height: 44px;
+    margin-top: 0.5rem;
+    color: var(--portfolio-accent);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+.js .hero-panel:hover,
+.hero-panel:focus-within { border-color: var(--portfolio-accent); }
+.hero-panel .project-primary-link:focus-visible {
+    outline: 2px solid var(--portfolio-accent);
+    outline-offset: 4px;
+}
+
 .hero-photo-wrap {
     border-radius: 0.95rem;
     overflow: hidden;

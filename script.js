@@ -588,7 +588,7 @@ const projectPresentation = {
 
         // Keep the native button as the keyboard control while extending its
         // click target to the card. Links and text selection retain their behavior.
-        document.querySelectorAll('.project-card').forEach(card => {
+        document.querySelectorAll('.project-card, .hero-panel').forEach(card => {
             const projectButton = card.querySelector('.project-primary-link');
             if (!projectButton) return;
 
