@@ -466,7 +466,6 @@ h5 {
     mask-image: linear-gradient(to bottom, #000, transparent 82%);
 }
 
-.project-thumb--jobtracker { background-color: #dcece8; }
 .project-thumb--spor { background-color: #e3ece4; }
 /* MatLogg light-theme tokens from MatLogg/DesignSystem/Colors.swift. */
 .project-card--matlogg {
@@ -594,13 +593,6 @@ h5 {
     backdrop-filter: blur(4px);
 }
 
-.project-thumb--jobtracker { padding-bottom: 2.75rem; }
-.project-thumb--jobtracker .browser-frame {
-    width: 82%;
-    max-width: 21rem;
-    transform: translateY(-0.35rem);
-}
-.project-thumb--jobtracker .project-thumb-screen { max-height: 7.5rem; }
 
 .browser-frame {
     position: relative;
@@ -1687,7 +1679,6 @@ html:not(.js) .project-primary-link { display: none; }
 #prosjekter .project-small-grid .project-status-note { font-size: 13px; }
 #prosjekter .project-small-grid .project-actions { padding-top: 15px; font-size: 14px; }
 #prosjekter .project-small-grid .project-secondary-link { font-size: 13px; }
-#prosjekter .project-small-grid .project-thumb--jobtracker { padding: 25px 24px 0; align-items: flex-start; }
 #prosjekter .project-small-grid .browser-frame { width: 100%; }
 @media (max-width: 800px) {
     #prosjekter .project-gallery { gap: 24px; }
@@ -1733,7 +1724,6 @@ html:not(.js) .project-primary-link { display: none; }
 #prosjekter .project-card--matlogg .matlogg-technologies span { color: #754c50; background: #f9e8dc; }
 #prosjekter .project-card--spor .app-technologies span { color: #205c50; background: #e6efea; }
 #prosjekter .project-card--poengjeger .app-technologies span { color: #09695e; background: #e1efea; }
-#prosjekter .project-card:has(.project-thumb--jobtracker) .project-primary-link { color: #205c50; }
 #prosjekter .project-secondary-link { color: #62676c; }
 #prosjekter .project-card::after { background: radial-gradient(19rem circle at var(--spotlight-x) var(--spotlight-y), rgba(120,125,118,.08), transparent 58%); }
 #prosjekter .project-card--matlogg::after { background: radial-gradient(19rem circle at var(--spotlight-x) var(--spotlight-y), rgba(183,47,75,.08), transparent 58%); }

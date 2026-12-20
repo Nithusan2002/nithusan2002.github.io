@@ -471,57 +471,13 @@ const projectData = {
             demoLabel: { no: "GitHub-repo", en: "GitHub repository" },
             demoUrl: "https://github.com/Nithusan2002/MatLogg"
         },
-        jobTracker: {
-            title: {
-                no: "JobTracker",
-                en: "JobTracker"
-            },
-            description: {
-                no: "JobTracker er et læringsprosjekt utviklet i hovedsak med AI for å holde oversikt over jobbsøknader og utforske Kotlin, Spring Boot og PostgreSQL.",
-                en: "JobTracker is a learning project developed primarily with AI to track job applications and explore Kotlin, Spring Boot and PostgreSQL."
-            },
-            features: {
-                no: [
-                    "Registrering av jobbsøknader med bedrift, stilling, dato, status, lenke og notater",
-                    "Søk og filtrering på status",
-                    "Redigering og sletting fra webgrensesnittet",
-                    "REST-API med validering og tydelige 400/404-feilsvar",
-                    "Dockerfile og Render-oppsett følger med i repoet",
-                    "43 automatiserte tester, inkludert API- og migreringstester mot PostgreSQL med Testcontainers",
-                    "GitHub Actions kjører tester og bygger appen på push og pull requests"
-                ],
-                en: [
-                    "Register applications with company, role, date, status, link, and notes",
-                    "Search and status filtering",
-                    "Edit and delete applications from the web interface",
-                    "REST API with validation and clear 400/404 error responses",
-                    "The repository includes a Dockerfile and Render setup",
-                    "43 automated tests, including API and migration tests against PostgreSQL with Testcontainers",
-                    "GitHub Actions runs the tests and builds the app on pushes and pull requests"
-                ]
-            },
-            technologies: ["Kotlin", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Gradle", "Docker", "HTML", "CSS", "JavaScript"],
-            challenges: {
-                no: "Prosjektet bruker en enkel klient-server-arkitektur. Frontend sender forespørsler til REST-API-et, som validerer dataene og lagrer dem i PostgreSQL. Jeg bruker prosjektet til å lære mer om denne flyten.",
-                en: "The project uses a simple client-server architecture. The frontend sends requests to the REST API, which validates the data and stores it in PostgreSQL. I use the project to learn more about this flow."
-            },
-            outcome: {
-                no: "Resultatet er en webapp med fem REST-endepunkter for å opprette, hente, endre og slette jobbsøknader. Alle 43 automatiserte testtilfeller og JAR-bygget bestod i GitHub Actions 18. oktober 2026. Demoen kjører på Render med PostgreSQL hos Supabase. Den bruker fiktive data og nullstilles ved oppstart og hvert 30. minutt. Første oppstart etter inaktivitet kan ta et par minutter. Koden ligger på GitHub.",
-                en: "The result is a web app with five REST endpoints for creating, retrieving, editing and deleting job applications. All 43 automated test cases and the JAR build passed in GitHub Actions on 18 October 2026. The demo runs on Render with PostgreSQL on Supabase. It uses fictional data and resets on startup and every 30 minutes. The first request after inactivity may take a couple of minutes. The code is available on GitHub."
-            },
-            screenshots: [{ src: "assets/jobtracker-screenshot.webp", width: 800, height: 556, alt: { no: "JobTracker: oversikt over jobbsøknader med søk og statusfilter", en: "JobTracker: job application overview with search and status filtering" } }],
-            screenshotLayout: "wide",
-            demoLabel: { no: "Prøv demo", en: "Try demo" },
-            demoUrl: "https://jobtracker-api-3npj.onrender.com/"
-        },
         };
 
 const projectPresentation = {
             sporOkonomi: {icon:'assets/icon-sage.svg', color:'#205c50', tint:'#e6efea', no:'Budsjett uten styr.', en:'Budgeting made simple.', status:['Under utvikling','In development']},
             matlogg: {icon:'assets/matlogg-app-icon-160.webp', color:'#b72f4b', tint:'#fff1e3', no:'Matlogging som passer hverdagen.', en:'Food logging for everyday life.', status:['Under utvikling','In development']},
             poengjeger: {icon:'assets/poengjeger-app-icon.png', color:'#09695e', tint:'#e1efea', no:'Sjekk før du handler.', en:'Check before you shop.', status:['Under utvikling','In development']},
-            webapp: {color:'#3456a4', tint:'#e8eefb', no:'Værdata for neste oppskytning.', en:'Weather data for the next launch.', status:['Studieprosjekt · gruppearbeid','University project · team work']},
-            jobTracker: {color:'#205c50', tint:'#e1efec', no:'Alle søknadene. Én oversikt.', en:'Every application. One overview.', status:['Offentlig demo','Public demo']}
+            webapp: {color:'#3456a4', tint:'#e8eefb', no:'Værdata for neste oppskytning.', en:'Weather data for the next launch.', status:['Studieprosjekt · gruppearbeid','University project · team work']}
 };
 
         let lastFocusedElement = null;
