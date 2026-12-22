@@ -1190,7 +1190,6 @@ h5 {
 
 .interest-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .interest-card { padding: 1.75rem; background: #f8fafc; border: 1px solid #dce5f1; border-radius: 1rem; }
-.interest-card > span { color: #0b57d0; font-family: 'Space Grotesk', sans-serif; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.12em; }
 .interest-card h3 { margin: 2.4rem 0 0.75rem; color: #0f172a; font-size: 1.25rem; }
 .interest-card p { color: #526174; line-height: 1.65; }
 
@@ -1212,6 +1211,14 @@ h5 {
 .hobby-photo:nth-child(3) { transform: rotate(-2.5deg) translate(-0.2rem, 0.35rem) scale(0.975); background: #e2ebf5; }
 .hobby-photo-placeholder.is-active,
 .hobby-photo.is-active { z-index: 3; opacity: 1; transform: none; background: linear-gradient(145deg, #f4f8fd, #e1ecf8); border-color: #b8cce2; box-shadow: 0 16px 30px rgba(25, 48, 82, 0.2); }
+.hobby-photo--lighthouse.is-active {
+    left: 50%;
+    right: auto;
+    width: 142.22%;
+    transform: translateX(-50%);
+    transition-property: opacity;
+}
+
 .hobby-photo-placeholder span::before { display: block; margin: 0 auto 0.5rem; color: #8ca3bd; content: '＋'; font-size: 1.7rem; font-weight: 400; text-align: center; }
 .gallery-hitarea { position: absolute; z-index: 5; inset-block: 0; width: 50%; cursor: pointer; background: transparent; border: 0; }
 .gallery-arrow {
@@ -1477,7 +1484,8 @@ h5 {
 .js .sidebar-layout .view-panel:not(.view-active) { display: none; }
 .sidebar-layout .view-active { animation: view-in 0.32s ease both; }
 .sidebar-layout .hero { padding-top: 0; }
-.sidebar-layout.personal-page .personal-hero { padding-top: 6rem; }
+.sidebar-layout.personal-page .personal-hero { padding-block: 4rem 3rem; }
+.personal-project-link { color: var(--portfolio-accent); text-decoration: underline; text-underline-offset: 0.2em; }
 .sidebar-layout .hero-inner { padding-block: 4rem; }
 .sidebar-layout .section-title { text-align: left; }
 .view-heading { max-width: 48rem; margin-bottom: 2rem; }
@@ -1592,7 +1600,7 @@ h5 {
     .sidebar-layout > .fixed { margin-left: 0; }
     .sidebar-layout .hero { min-height: 0; padding-top: 4.75rem; }
     .sidebar-layout .hero-inner { padding-block: 2.5rem 3rem; }
-    .sidebar-layout.personal-page .personal-hero { padding-top: 7.5rem; }
+    .sidebar-layout.personal-page .personal-hero { padding-block: 6rem 2.5rem; }
     .sidebar-layout #prosjekter,
     .sidebar-layout #om,
     .sidebar-layout #mal,
